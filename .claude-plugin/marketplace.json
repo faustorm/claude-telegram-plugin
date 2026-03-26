@@ -1,0 +1,12 @@
+{
+  "name": "claude-telegram-plugin",
+  "description": "Fork of the official Telegram plugin for Claude Code",
+  "plugins": [
+    {
+      "name": "telegram",
+      "description": "Telegram messaging bridge with built-in access control. Manage pairing, allowlists, and policy via /telegram:access.",
+      "category": "productivity",
+      "source": "./external_plugins/telegram"
+    }
+  ]
+}
